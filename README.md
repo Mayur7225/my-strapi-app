@@ -27,3 +27,6 @@ Strapi application is running successfully on the local system.
 
 ## Loom Video
 https://www.loom.com/share/e85211b26be844dfb0b59f6dd52060bc
+
+## pull Request
+This branch contains Task-1 submission for review.
